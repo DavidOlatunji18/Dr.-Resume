@@ -8,7 +8,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
-  title: "AI Resume Screener",
+  title: "Dr. Resume",
   description: "Upload your resume and get an instant AI-powered ATS analysis against any job description.",
 };
 
